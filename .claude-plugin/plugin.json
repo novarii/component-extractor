@@ -1,0 +1,23 @@
+{
+  "name": "component-extractor",
+  "displayName": "Component Extractor",
+  "version": "0.1.0",
+  "description": "A suite of web-design extraction skills: faithfully replicate any live web component — WebGL shader backgrounds, JS-driven inline SVG, blended CSS composites — by extracting the real shipped design (shaders, generators, computed styles, live GPU/scene state) and verifying with quantitative oracles instead of eyeballing pixels.",
+  "author": {
+    "name": "novarii",
+    "email": "cahara44@gmail.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/novarii/component-extractor",
+  "repository": "https://github.com/novarii/component-extractor",
+  "keywords": [
+    "webgl",
+    "svg",
+    "css",
+    "shaders",
+    "extraction",
+    "replica",
+    "browser-automation",
+    "verification"
+  ]
+}

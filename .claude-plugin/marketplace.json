@@ -1,0 +1,15 @@
+{
+  "name": "component-extractor",
+  "description": "Web-design extraction skills: replicate live WebGL / SVG / CSS-composite components by extracting the real shipped design and verifying with quantitative oracles.",
+  "owner": {
+    "name": "novarii",
+    "email": "cahara44@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "component-extractor",
+      "source": "./",
+      "description": "Faithfully replicate any live web component — WebGL shader backgrounds, JS-driven inline SVG, blended CSS composites — by extracting the real shipped design and verifying with quantitative oracles."
+    }
+  ]
+}
